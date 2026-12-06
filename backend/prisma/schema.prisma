@@ -73,6 +73,7 @@ enum tipoCultura {
   Fruticultura
   Morango
   Cereja
+  Outra
 }
 
 model Dispositivo {

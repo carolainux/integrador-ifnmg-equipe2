@@ -20,7 +20,7 @@ function mostrarSenha(idCampo, idIcone) {
 const API_BASE = localStorage.getItem('agrosensor_api_base')
     || `http://${location.hostname || 'localhost'}:3000/api`;
 
-const rotulosCultura = { Feijao: 'Feijão', Abobora: 'Abóbora', Rucula: 'Rúcula' };
+const rotulosCultura = { Feijao: 'Feijão', Abobora: 'Abóbora', Rucula: 'Rúcula', Outra: 'Outra cultura' };
 const rotuloCultura = valor => rotulosCultura[valor] || valor;
 
 function tokenAtual() {
